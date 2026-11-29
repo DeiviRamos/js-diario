@@ -1,6 +1,6 @@
 # js-diario
 
-Cuaderno de aprendizaje diario de JavaScript.
+Cuaderno de aprendizaje diario: JavaScript + Software Engineering (17 módulos, ~6 meses).
 
 - `plan.md` — temario
 - `progreso.md` — tema actual y lo dominado

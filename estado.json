@@ -3,18 +3,113 @@
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 0,
   "dias_totales": 0,
-  "ejercicios": { "correctos": 0, "incorrectos": 0 },
+  "ejercicios": {
+    "correctos": 0,
+    "incorrectos": 0
+  },
   "modulos": [
-    { "n": 1, "nombre": "Fundamentos", "subtemas": 7, "dominados": 0 },
-    { "n": 2, "nombre": "Funciones", "subtemas": 5, "dominados": 0 },
-    { "n": 3, "nombre": "Arrays y objetos", "subtemas": 6, "dominados": 0 },
-    { "n": 4, "nombre": "Asincronía", "subtemas": 6, "dominados": 0 },
-    { "n": 5, "nombre": "Módulos y Node", "subtemas": 4, "dominados": 0 },
-    { "n": 6, "nombre": "Clases y POO", "subtemas": 3, "dominados": 0 },
-    { "n": 7, "nombre": "Errores y calidad", "subtemas": 3, "dominados": 0 },
-    { "n": 8, "nombre": "DOM y navegador", "subtemas": 4, "dominados": 0 },
-    { "n": 9, "nombre": "TypeScript", "subtemas": 3, "dominados": 0 },
-    { "n": 10, "nombre": "Integración", "subtemas": 3, "dominados": 0 }
+    {
+      "n": 1,
+      "nombre": "Fundamentos del lenguaje",
+      "subtemas": 7,
+      "dominados": 0
+    },
+    {
+      "n": 2,
+      "nombre": "Control de flujo y complejidad",
+      "subtemas": 5,
+      "dominados": 0
+    },
+    {
+      "n": 3,
+      "nombre": "Funciones",
+      "subtemas": 7,
+      "dominados": 0
+    },
+    {
+      "n": 4,
+      "nombre": "Arrays y objetos",
+      "subtemas": 8,
+      "dominados": 0
+    },
+    {
+      "n": 5,
+      "nombre": "Hash maps y conjuntos",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 6,
+      "nombre": "Pilas y colas",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 7,
+      "nombre": "Errores, debugging y testing",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 8,
+      "nombre": "Asincronía",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 9,
+      "nombre": "HTTP y APIs",
+      "subtemas": 5,
+      "dominados": 0
+    },
+    {
+      "n": 10,
+      "nombre": "Node y módulos",
+      "subtemas": 5,
+      "dominados": 0
+    },
+    {
+      "n": 11,
+      "nombre": "POO en JS",
+      "subtemas": 5,
+      "dominados": 0
+    },
+    {
+      "n": 12,
+      "nombre": "Principios y patrones de diseño",
+      "subtemas": 5,
+      "dominados": 0
+    },
+    {
+      "n": 13,
+      "nombre": "Árboles y grafos",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 14,
+      "nombre": "Ordenamiento y búsqueda",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 15,
+      "nombre": "TypeScript",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 16,
+      "nombre": "DOM y navegador",
+      "subtemas": 4,
+      "dominados": 0
+    },
+    {
+      "n": 17,
+      "nombre": "Proyecto integrador",
+      "subtemas": 5,
+      "dominados": 0
+    }
   ],
   "errores_abiertos": [],
   "historial": []
