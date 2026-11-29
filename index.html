@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>js-diario · progreso</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --line:#2a2f3a; --txt:#e6e8ee; --mut:#9aa1ae; --acc:#f7df1e; --ok:#4ade80; --bad:#f87171; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--txt); }
+  main { max-width:960px; margin:0 auto; padding:32px 20px 60px; }
+  h1 { margin:0 0 4px; font-size:28px; } h1 span { color:var(--acc); }
+  .sub { color:var(--mut); margin-bottom:28px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:28px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .kpi b { display:block; font-size:30px; margin-top:4px; } .kpi small { color:var(--mut); }
+  h2 { font-size:17px; margin:28px 0 12px; }
+  .mod { display:grid; grid-template-columns:200px 1fr 50px; align-items:center; gap:12px; padding:7px 0; font-size:14px; }
+  .bar { height:10px; background:var(--line); border-radius:6px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--acc); border-radius:6px; }
+  .mod.actual { font-weight:700; } .mod.actual .n::after { content:" ◀"; color:var(--acc); }
+  .pct { color:var(--mut); text-align:right; }
+  table { width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border-radius:12px; overflow:hidden; }
+  th,td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); }
+  th { color:var(--mut); font-weight:500; }
+  .hoy { color:var(--bad); font-weight:700; }
+  .vacio { color:var(--mut); padding:16px; background:var(--card); border-radius:12px; }
+  .dias { display:flex; flex-wrap:wrap; gap:4px; }
+  .dia { width:16px; height:16px; border-radius:3px; background:var(--line); }
+  .dia.l1 { background:#3f6212; } .dia.l2 { background:#65a30d; } .dia.l3 { background:var(--ok); }
+</style>
+</head>
+<body>
+<main>
+  <h1>js<span>-diario</span></h1>
+  <div class="sub" id="sub">Cargando…</div>
+  <div class="kpis" id="kpis"></div>
+  <h2>Avance por módulo</h2>
+  <div id="mods"></div>
+  <h2>Errores por repasar</h2>
+  <div id="errs"></div>
+  <h2>Actividad</h2>
+  <div class="dias" id="dias"></div>
+</main>
+<script>
+fetch('estado.json?t=' + Date.now()).then(r => r.json()).then(e => {
+  const hoy = new Date().toISOString().slice(0,10);
+  const tot = e.ejercicios.correctos + e.ejercicios.incorrectos;
+  const pct = tot ? Math.round(100 * e.ejercicios.correctos / tot) : 0;
+  const nAct = parseInt(e.tema_actual);
+  document.getElementById('sub').textContent = 'Tema actual: ' + e.tema_actual + ' · actualizado ' + e.actualizado;
+  document.getElementById('kpis').innerHTML = [
+    ['Racha', e.racha + ' 🔥'], ['Días de estudio', e.dias_totales],
+    ['Acierto', pct + '%'], ['Errores abiertos', e.errores_abiertos.length]
+  ].map(([k,v]) => `<div class="kpi"><small>${k}</small><b>${v}</b></div>`).join('');
+  document.getElementById('mods').innerHTML = e.modulos.map(m => {
+    const p = Math.round(100 * m.dominados / m.subtemas);
+    return `<div class="mod ${m.n===nAct?'actual':''}"><span class="n">${m.n}. ${m.nombre}</span>
+      <div class="bar"><i style="width:${p}%"></i></div><span class="pct">${p}%</span></div>`;
+  }).join('');
+  const errs = [...e.errores_abiertos].sort((a,b) => a.proximo_repaso.localeCompare(b.proximo_repaso));
+  document.getElementById('errs').innerHTML = errs.length
+    ? `<table><tr><th>ID</th><th>Concepto</th><th>Veces</th><th>Nivel</th><th>Próximo repaso</th></tr>` +
+      errs.map(x => `<tr><td>${x.id}</td><td>${x.concepto}</td><td>${x.veces}</td><td>${x.nivel}/3</td>
+        <td class="${x.proximo_repaso<=hoy?'hoy':''}">${x.proximo_repaso}</td></tr>`).join('') + `</table>`
+    : `<div class="vacio">Sin errores abiertos todavía.</div>`;
+  document.getElementById('dias').innerHTML = e.historial.length
+    ? e.historial.map(h => {
+        const r = h.total ? h.correctos / h.total : 0;
+        const l = !h.respondido ? '' : r >= .9 ? 'l3' : r >= .6 ? 'l2' : 'l1';
+        return `<div class="dia ${l}" title="${h.fecha} · ${h.tema} · ${h.correctos}/${h.total}"></div>`;
+      }).join('')
+    : `<div class="vacio">Aún no hay días registrados.</div>`;
+});
+</script>
+</body>
+</html>

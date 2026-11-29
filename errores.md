@@ -1,8 +1,9 @@
 # Registro de errores
 
-Formato: fecha | tema | qué hice | por qué está mal | concepto | veces repetido | estado (abierto/superado)
+Repaso espaciado: cada error vuelve a los **1, 3, 7 y 14 días**.
+- Nivel 0 → próximo repaso en 1 día · Nivel 1 → 3 días · Nivel 2 → 7 días · Nivel 3 → 14 días
+- Si en el repaso lo resuelve bien: sube un nivel. Si falla: vuelve a nivel 0 y suma 1 a "Veces".
+- Si acierta en nivel 3 → estado "superado".
 
-Un error pasa a "superado" cuando se resuelve bien 2 veces seguidas en repasos.
-
-| Fecha | Tema | Qué hice | Por qué está mal | Concepto | Veces | Estado |
-|---|---|---|---|---|---|---|
+| ID | Fecha | Tema | Qué hice | Por qué está mal | Concepto | Veces | Nivel | Próximo repaso | Estado |
+|---|---|---|---|---|---|---|---|---|---|

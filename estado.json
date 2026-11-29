@@ -1,0 +1,21 @@
+{
+  "actualizado": "2026-11-29",
+  "tema_actual": "1.1 Cómo se ejecuta JS",
+  "racha": 0,
+  "dias_totales": 0,
+  "ejercicios": { "correctos": 0, "incorrectos": 0 },
+  "modulos": [
+    { "n": 1, "nombre": "Fundamentos", "subtemas": 7, "dominados": 0 },
+    { "n": 2, "nombre": "Funciones", "subtemas": 5, "dominados": 0 },
+    { "n": 3, "nombre": "Arrays y objetos", "subtemas": 6, "dominados": 0 },
+    { "n": 4, "nombre": "Asincronía", "subtemas": 6, "dominados": 0 },
+    { "n": 5, "nombre": "Módulos y Node", "subtemas": 4, "dominados": 0 },
+    { "n": 6, "nombre": "Clases y POO", "subtemas": 3, "dominados": 0 },
+    { "n": 7, "nombre": "Errores y calidad", "subtemas": 3, "dominados": 0 },
+    { "n": 8, "nombre": "DOM y navegador", "subtemas": 4, "dominados": 0 },
+    { "n": 9, "nombre": "TypeScript", "subtemas": 3, "dominados": 0 },
+    { "n": 10, "nombre": "Integración", "subtemas": 3, "dominados": 0 }
+  ],
+  "errores_abiertos": [],
+  "historial": []
+}
