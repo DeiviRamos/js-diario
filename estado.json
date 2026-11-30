@@ -1,11 +1,11 @@
 {
   "actualizado": "2026-11-29",
   "tema_actual": "1.1 Cómo se ejecuta JS",
-  "racha": 0,
-  "dias_totales": 0,
+  "racha": 1,
+  "dias_totales": 1,
   "ejercicios": {
-    "correctos": 0,
-    "incorrectos": 0
+    "correctos": 2,
+    "incorrectos": 3
   },
   "modulos": [
     {
@@ -111,8 +111,38 @@
       "dominados": 0
     }
   ],
-  "errores_abiertos": [],
+  "errores_abiertos": [
+    {
+      "id": "E001",
+      "concepto": "Propiedad inexistente → undefined; typeof",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E002",
+      "concepto": "Reasignar const → TypeError",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E003",
+      "concepto": "Separar calcular de mostrar; nombres descriptivos",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    }
+  ],
   "historial": [
+    {
+      "fecha": "2026-11-29",
+      "tema": "Leer código real: reporte de cohorte (diagnóstico)",
+      "tipo": "domingo",
+      "total": 5,
+      "correctos": 2,
+      "respondido": true
+    },
     {
       "fecha": "2026-11-29",
       "tema": "1.1 Cómo se ejecuta JS",
