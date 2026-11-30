@@ -25,5 +25,5 @@ En **Codespaces** (botón verde *Code* → *Codespaces* → *Create codespace on
 
 ```bash
 npm test                         # corre todos los tests del repo
-node --test dias/2026-12-01/     # solo los de un día
+node --test dias/2026-12-01/*.test.js   # solo los de un día (Node 22 no acepta carpetas)
 ```
