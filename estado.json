@@ -115,9 +115,9 @@
   "historial": [
     {
       "fecha": "2026-11-29",
-      "tema": "Leer código real: reporte de cohorte (diagnóstico)",
-      "tipo": "domingo",
-      "total": 5,
+      "tema": "1.1 Cómo se ejecuta JS",
+      "tipo": "leccion",
+      "total": 4,
       "correctos": 0,
       "respondido": false
     }
