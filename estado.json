@@ -4,8 +4,8 @@
   "racha": 1,
   "dias_totales": 1,
   "ejercicios": {
-    "correctos": 2,
-    "incorrectos": 3
+    "correctos": 3,
+    "incorrectos": 6
   },
   "modulos": [
     {
@@ -132,6 +132,34 @@
       "veces": 1,
       "nivel": 0,
       "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E004",
+      "concepto": "console.log separa argumentos con espacio",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E005",
+      "concepto": "+ con string concatena (coerción)",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E006",
+      "concepto": "Qué API pertenece a qué runtime",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
+    },
+    {
+      "id": "E007",
+      "concepto": "Parámetros + return de un valor construido",
+      "veces": 1,
+      "nivel": 0,
+      "proximo_repaso": "2026-11-30"
     }
   ],
   "historial": [
@@ -148,8 +176,8 @@
       "tema": "1.1 Cómo se ejecuta JS",
       "tipo": "leccion",
       "total": 4,
-      "correctos": 0,
-      "respondido": false
+      "correctos": 1,
+      "respondido": true
     }
   ]
 }
