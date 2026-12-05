@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-05",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -192,6 +192,14 @@
       "tema": "1.1 Cómo se ejecuta JS (process.argv, REPL, exit code)",
       "tipo": "leccion",
       "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "Mini proyecto: reporte de cohorte por terminal (1.1)",
+      "tipo": "sabado",
+      "total": 9,
       "correctos": 0,
       "respondido": false
     }
