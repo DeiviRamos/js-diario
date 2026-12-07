@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -208,6 +208,14 @@
       "tema": "Leer código real: resumen.js (argv, stdout/stderr, exit code)",
       "tipo": "domingo",
       "total": 8,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "1.1 Cómo se ejecuta JS (sesión exprés: examen de salida)",
+      "tipo": "leccion",
+      "total": 6,
       "correctos": 0,
       "respondido": false
     }
