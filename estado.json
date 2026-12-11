@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -240,6 +240,14 @@
       "tema": "1.1 Cómo se ejecuta JS (window is not defined en Next.js)",
       "tipo": "leccion",
       "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "1.1 Cómo se ejecuta JS (lenguaje vs runtime, alternativas)",
+      "tipo": "viernes",
+      "total": 7,
       "correctos": 0,
       "respondido": false
     }
