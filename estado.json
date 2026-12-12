@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -247,6 +247,14 @@
       "fecha": "2026-12-11",
       "tema": "1.1 Cómo se ejecuta JS (lenguaje vs runtime, alternativas)",
       "tipo": "viernes",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "Mini proyecto exprés: Demo Day (1.1 + E007/E003)",
+      "tipo": "sabado",
       "total": 7,
       "correctos": 0,
       "respondido": false
