@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -278,6 +278,14 @@
     {
       "fecha": "2026-12-15",
       "tema": "1.1 Cómo se ejecuta JS (traductor Python → JS)",
+      "tipo": "leccion",
+      "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "1.1 Cómo se ejecuta JS (test exprés de salida)",
       "tipo": "leccion",
       "total": 6,
       "correctos": 0,
