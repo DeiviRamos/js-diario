@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -312,6 +312,14 @@
       "tema": "Mini proyecto: arregla el script roto (1.1 + debugging)",
       "tipo": "sabado",
       "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "Leer código real: crecimiento.js (1.1)",
+      "tipo": "domingo",
+      "total": 7,
       "correctos": 0,
       "respondido": false
     }
