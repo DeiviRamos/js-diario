@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -320,6 +320,14 @@
       "tema": "Leer código real: crecimiento.js (1.1)",
       "tipo": "domingo",
       "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "1.1 Cómo se ejecuta JS (REPL vs archivo)",
+      "tipo": "leccion",
+      "total": 6,
       "correctos": 0,
       "respondido": false
     }
