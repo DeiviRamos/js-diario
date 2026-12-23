@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -334,6 +334,14 @@
     {
       "fecha": "2026-12-22",
       "tema": "1.1 Cómo se ejecuta JS (dónde aparece el console.log)",
+      "tipo": "leccion",
+      "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "1.1 Cómo se ejecuta JS (editar, guardar, correr y node --watch)",
       "tipo": "leccion",
       "total": 6,
       "correctos": 0,
