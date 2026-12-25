@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -351,6 +351,14 @@
       "fecha": "2026-12-24",
       "tema": "1.1 Cómo se ejecuta JS (leer errores de la terminal)",
       "tipo": "leccion",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "1.1 Cómo se ejecuta JS (¿Node o navegador? typeof window)",
+      "tipo": "viernes",
       "total": 7,
       "correctos": 0,
       "respondido": false
