@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -360,6 +360,14 @@
       "tema": "1.1 Cómo se ejecuta JS (¿Node o navegador? typeof window)",
       "tipo": "viernes",
       "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "Mini proyecto exprés: la consola del Demo Day (1.1 + E005/E007/E002)",
+      "tipo": "sabado",
+      "total": 4,
       "correctos": 0,
       "respondido": false
     }
