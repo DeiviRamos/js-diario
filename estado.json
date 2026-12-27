@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -367,6 +367,14 @@
       "fecha": "2026-12-26",
       "tema": "Mini proyecto exprés: la consola del Demo Day (1.1 + E005/E007/E002)",
       "tipo": "sabado",
+      "total": 4,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "Leer código real: cierre.js (1.1 + repasos E004/E001/E006)",
+      "tipo": "domingo",
       "total": 4,
       "correctos": 0,
       "respondido": false
