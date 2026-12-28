@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -376,6 +376,14 @@
       "tema": "Leer código real: cierre.js (1.1 + repasos E004/E001/E006)",
       "tipo": "domingo",
       "total": 4,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "1.1 Cómo se ejecuta JS (export, import y node --test)",
+      "tipo": "leccion",
+      "total": 6,
       "correctos": 0,
       "respondido": false
     }
