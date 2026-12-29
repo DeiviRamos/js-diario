@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -384,6 +384,14 @@
       "tema": "1.1 Cómo se ejecuta JS (export, import y node --test)",
       "tipo": "leccion",
       "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "1.1 Cómo se ejecuta JS (process.argv, el sys.argv de Node)",
+      "tipo": "leccion",
+      "total": 5,
       "correctos": 0,
       "respondido": false
     }
