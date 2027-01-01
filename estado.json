@@ -414,7 +414,7 @@
     {
       "fecha": "2027-01-01",
       "tema": "1.1 Cómo se ejecuta JS (globalThis, window vs global, typeof)",
-      "tipo": "leccion+entrevista",
+      "tipo": "viernes",
       "total": 7,
       "correctos": 0,
       "respondido": false
