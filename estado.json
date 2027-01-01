@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -408,6 +408,14 @@
       "tema": "1.1 Cómo se ejecuta JS (SyntaxError vs error en ejecución, node --check)",
       "tipo": "leccion",
       "total": 6,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2027-01-01",
+      "tema": "1.1 Cómo se ejecuta JS (globalThis, window vs global, typeof)",
+      "tipo": "leccion+entrevista",
+      "total": 7,
       "correctos": 0,
       "respondido": false
     }
