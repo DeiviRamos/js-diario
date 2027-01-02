@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "tema_actual": "1.1 Cómo se ejecuta JS",
   "racha": 1,
   "dias_totales": 1,
@@ -415,6 +415,14 @@
       "fecha": "2027-01-01",
       "tema": "1.1 Cómo se ejecuta JS (globalThis, window vs global, typeof)",
       "tipo": "viernes",
+      "total": 7,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2027-01-02",
+      "tema": "Mini proyecto: reporte de la cohorte Verano 2027 (1.1 + E004/E006/E003)",
+      "tipo": "sabado",
       "total": 7,
       "correctos": 0,
       "respondido": false
